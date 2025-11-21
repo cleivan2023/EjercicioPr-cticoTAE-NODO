@@ -1,0 +1,18 @@
+Módulo 3: FUNDAMENTOS DE PROGRAMACIÓN APLICADOS AL
+TESTING (JAVASCRIPT)
+
+Ejercicio Práctico 1
+
+AUTOMATIZACIÓN DE PRUEBA CON FUNCIONES Y ESTRUCTURAS DE
+CONTROL
+
+Instrucciones:
+Cree una función llamada validarUsuario que reciba un objeto con las propiedades nombre,
+edad y correo. La función debe:
+• Verificar que el nombre no esté vacío.
+• Verificar que la edad sea mayor o igual a 18.
+• Verificar que el correo contenga el símbolo @.
+La función debe retornar un objeto con una propiedad valido (true o false) y un mensaje
+explicativo. Luego, escriba un pequeño script que pruebe esta función con diferentes entradas
+y muestre los resultados en consola.
+
